@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 const siteUrl = "https://www.foundrycodeworks.com";
-const title = "Foundry Codeworks | Web & Software Development in Burlington, ON";
+const title = "Foundry Codeworks — Web & Software Development, Burlington ON";
 const description =
-  "Custom websites and software for growing businesses in Burlington, Oakville, Milton and the Halton region — designed and coded in-house, not resold from a template shop.";
+  "Foundry Codeworks is a web & software development studio in Burlington, Ontario. Websites, custom software and ongoing support — designed and coded in-house by a developer, not resold from a template shop.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -56,7 +56,7 @@ export default function RootLayout({
       <head>
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@500;600&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap"
         />
       </head>
       <body>{children}</body>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 712" role="img" aria-label="Clean graphic illustration of custom billing software">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1013"/>
+      <stop offset="1" stop-color="#12151a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#ff5e00"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="712" fill="url(#bg)"/>
+  <!-- subtle blueprint grid -->
+  <g stroke="#f0eee9" stroke-opacity="0.05">
+    <line x1="0" y1="118" x2="1200" y2="118"/><line x1="0" y1="237" x2="1200" y2="237"/>
+    <line x1="0" y1="356" x2="1200" y2="356"/><line x1="0" y1="475" x2="1200" y2="475"/>
+    <line x1="0" y1="594" x2="1200" y2="594"/>
+    <line x1="200" y1="0" x2="200" y2="712"/><line x1="400" y1="0" x2="400" y2="712"/>
+    <line x1="600" y1="0" x2="600" y2="712"/><line x1="800" y1="0" x2="800" y2="712"/>
+    <line x1="1000" y1="0" x2="1000" y2="712"/>
+  </g>
+  <circle cx="1080" cy="60" r="220" fill="#ff7a1a" opacity="0.07"/>
+
+  <!-- ===== Invoice card ===== -->
+  <rect x="56" y="48" width="648" height="616" rx="20" fill="#171b21" stroke="#2a2f37" stroke-width="1.5"/>
+  <!-- invoice header -->
+  <rect x="88" y="80" width="52" height="52" rx="12" fill="url(#accent)"/>
+  <text x="114" y="117" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#14100b" text-anchor="middle">$</text>
+  <text x="156" y="104" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#f2f0eb">Invoice</text>
+  <text x="156" y="128" font-family="'Courier New', monospace" font-size="12" letter-spacing="2" fill="#a3a8b0">WHOLESALE BILLING</text>
+  <rect x="544" y="84" width="128" height="36" rx="18" fill="#0e1013" stroke="#2a2f37"/>
+  <circle cx="566" cy="102" r="6" fill="#3ecf6f"/>
+  <text x="582" y="108" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#f2f0eb">Ready</text>
+
+  <!-- table header -->
+  <text x="88" y="176" font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6d727b">ITEM</text>
+  <text x="368" y="176" font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6d727b">WEIGHT</text>
+  <text x="472" y="176" font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6d727b">RATE</text>
+  <text x="672" y="176" font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6d727b" text-anchor="end">AMOUNT</text>
+  <line x1="88" y1="192" x2="672" y2="192" stroke="#2a2f37"/>
+
+  <!-- rows -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#a3a8b0">
+    <circle cx="100" cy="226" r="7" fill="#ff7a1a"/>
+    <rect x="120" y="218" width="168" height="13" rx="6.5" fill="#c9cdd3"/>
+    <text x="368" y="232">120 kg</text><text x="472" y="232">Per 20 kg</text>
+    <rect x="584" y="218" width="88" height="13" rx="6.5" fill="#8f959e"/>
+    <line x1="88" y1="254" x2="672" y2="254" stroke="#23272e"/>
+
+    <circle cx="100" cy="288" r="7" fill="#ff7a1a" opacity=".75"/>
+    <rect x="120" y="280" width="142" height="13" rx="6.5" fill="#c9cdd3"/>
+    <text x="368" y="294">84 kg</text><text x="472" y="294">Per 20 kg</text>
+    <rect x="596" y="280" width="76" height="13" rx="6.5" fill="#8f959e"/>
+    <line x1="88" y1="316" x2="672" y2="316" stroke="#23272e"/>
+
+    <circle cx="100" cy="350" r="7" fill="#ff7a1a" opacity=".5"/>
+    <rect x="120" y="342" width="186" height="13" rx="6.5" fill="#c9cdd3"/>
+    <text x="368" y="356">210 kg</text><text x="472" y="356">Per 20 kg</text>
+    <rect x="578" y="342" width="94" height="13" rx="6.5" fill="#8f959e"/>
+    <line x1="88" y1="378" x2="672" y2="378" stroke="#23272e"/>
+
+    <circle cx="100" cy="412" r="7" fill="#3ecf6f"/>
+    <rect x="120" y="404" width="122" height="13" rx="6.5" fill="#c9cdd3"/>
+    <text x="368" y="418">56 kg</text><text x="472" y="418">Per 20 kg</text>
+    <rect x="604" y="404" width="68" height="13" rx="6.5" fill="#8f959e"/>
+  </g>
+
+  <!-- deductions + total -->
+  <rect x="88" y="448" width="584" height="1" fill="#2a2f37"/>
+  <text x="88" y="486" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#a3a8b0">Deductions &amp; adjustments</text>
+  <rect x="596" y="474" width="76" height="12" rx="6" fill="#5c626b"/>
+  <rect x="88" y="508" width="584" height="64" rx="12" fill="url(#accent)"/>
+  <text x="112" y="549" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#14100b">Total due</text>
+  <rect x="520" y="532" width="128" height="16" rx="8" fill="#14100b" opacity=".72"/>
+
+  <!-- actions -->
+  <rect x="88" y="596" width="176" height="44" rx="10" fill="#f2f0eb"/>
+  <text x="176" y="624" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#14100b" text-anchor="middle">Print bill</text>
+  <rect x="280" y="596" width="176" height="44" rx="10" fill="none" stroke="#3a404a"/>
+  <text x="368" y="624" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#f2f0eb" text-anchor="middle">Share bill</text>
+  <text x="672" y="622" font-family="'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#6d727b" text-anchor="end">IN SECONDS</text>
+
+  <!-- ===== Right column ===== -->
+  <!-- Daily summary -->
+  <rect x="736" y="48" width="408" height="196" rx="20" fill="#171b21" stroke="#2a2f37" stroke-width="1.5"/>
+  <text x="768" y="88" font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6d727b">DAILY SUMMARY</text>
+  <text x="768" y="122" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#f2f0eb">Today at a glance</text>
+  <g fill="#ff7a1a">
+    <rect x="768" y="168" width="34" height="44" rx="6"/>
+    <rect x="818" y="150" width="34" height="62" rx="6" opacity=".8"/>
+    <rect x="868" y="182" width="34" height="30" rx="6" opacity=".6"/>
+    <rect x="918" y="140" width="34" height="72" rx="6" opacity=".9"/>
+    <rect x="968" y="160" width="34" height="52" rx="6" opacity=".7"/>
+    <rect x="1018" y="132" width="34" height="80" rx="6" opacity=".45"/>
+  </g>
+
+  <!-- Customer accounts -->
+  <rect x="736" y="268" width="408" height="196" rx="20" fill="#171b21" stroke="#2a2f37" stroke-width="1.5"/>
+  <text x="768" y="308" font-family="'Courier New', monospace" font-size="11" letter-spacing="2" fill="#6d727b">CUSTOMER ACCOUNTS</text>
+  <text x="768" y="342" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#f2f0eb">Balances, handled</text>
+  <circle cx="790" cy="388" r="18" fill="#ff7a1a"/>
+  <rect x="820" y="376" width="148" height="12" rx="6" fill="#c9cdd3"/>
+  <rect x="820" y="396" width="96" height="11" rx="5.5" fill="#5c626b"/>
+  <rect x="1028" y="372" width="84" height="32" rx="16" fill="#0e1013" stroke="#2a2f37"/>
+  <text x="1070" y="393" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#3ecf6f" text-anchor="middle">Settled</text>
+  <circle cx="790" cy="432" r="18" fill="#3a404a"/>
+  <rect x="820" y="420" width="124" height="12" rx="6" fill="#c9cdd3"/>
+  <rect x="820" y="440" width="110" height="11" rx="5.5" fill="#5c626b"/>
+
+  <!-- Offline-first -->
+  <rect x="736" y="488" width="408" height="176" rx="20" fill="#ff7a1a"/>
+  <circle cx="800" cy="552" r="30" fill="#14100b"/>
+  <path d="M788 552 l9 9 l18 -20" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="848" y="546" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#14100b">Offline-first</text>
+  <text x="848" y="574" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#3a2410">Works on the phone — no internet needed</text>
+  <rect x="768" y="604" width="160" height="34" rx="17" fill="#14100b"/>
+  <text x="848" y="626" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">In daily use</text>
+  <text x="1112" y="626" font-family="'Courier New', monospace" font-size="11" letter-spacing="1.5" fill="#7a3c0d" text-anchor="end">PHONE-FIRST</text>
+</svg>
