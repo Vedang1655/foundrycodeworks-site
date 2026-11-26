@@ -1,5 +1,4 @@
 import Script from "next/script";
-import { SKYLAWN_PHOTO } from "./skylawn-photo";
 
 export default function Page() {
   return (
@@ -115,15 +114,15 @@ export default function Page() {
           <article className="work-item rv">
             <div className="work-media">
               <div className="photo-frame">
-                <img src={SKYLAWN_PHOTO} alt="Finished two-tier retaining wall built by Skylawn Landscape Contractors in Burlington — the client website Foundry Codeworks designed and built" loading="lazy" />
+                <img src="/work/landscaping-graphic.svg" alt="Illustration of a landscaping company website designed and built by Foundry Codeworks" loading="lazy" />
               </div>
             </div>
             <div className="work-copy">
               <p className="kind">Client website · Burlington, ON <span className="client-badge">Newest client project</span></p>
-              <h3>Skylawn Landscape Contractors</h3>
-              <p>A marketing website for a Burlington landscaping company with 45 years in business. Built around their real job photos — retaining walls, levelling and stonework — with their full service list and a quote-request flow that turns visitors into calls.</p>
+              <h3>Landscaping Company Website</h3>
+              <p>A marketing website for a Burlington landscaping company, built around the work they want to sell — retaining walls, levelling and stonework — with their full service list and a quote-request flow that turns visitors into calls.</p>
               <div className="tags"><span className="tag">Website design</span><span className="tag">Build</span><span className="tag">Local business</span><span className="tag">Photo-led</span></div>
-              <div className="work-fact"><span className="big">45 yrs</span><span className="small">of landscaping work behind the business this site now sells</span></div>
+              <div className="work-fact"><span className="big">Quote-first</span><span className="small">every section designed to turn visitors into quote requests</span></div>
             </div>
           </article>
 
@@ -206,7 +205,7 @@ export default function Page() {
             <span className="label">About the studio</span>
             <h2>Built by a developer,<br />not a reseller.</h2>
             <p>Foundry Codeworks is a one-developer studio in Burlington, Ontario, run by <strong>Vedang Khamar</strong> — a Computer Engineering graduate with a Post-Degree Certificate in Web Development and years of hands-on experience building real projects for real businesses and customers.</p>
-            <p>Every project is <strong>designed and coded in-house by Vedang personally</strong>. MealHQ, Viszlyn, the custom billing software and the Skylawn site above aren’t portfolio decoration — they’re products and client sites he built, shipped and still maintains.</p>
+            <p>Every project is <strong>designed and coded in-house by Vedang personally</strong>. MealHQ, Viszlyn, the custom billing software and the client site above aren’t portfolio decoration — they’re products and client sites he built, shipped and still maintains.</p>
             <p>That’s the whole pitch: when you hire Foundry Codeworks, <strong>the person on the call is the person writing your code.</strong></p>
             <div className="stack-block">
               <span className="label">The stack</span>
